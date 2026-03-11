@@ -1,8 +1,8 @@
 {
   "openapi": "3.0.1",
   "info": {
-    "title": "APP.APINew",
-    "version": "1.0"
+    "title": "App.APINew",
+    "version": "1"
   },
   "paths": {
     "/api/Categories": {

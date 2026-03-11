@@ -1,48 +1,25 @@
-using App.APINew.ExceptionHandlers;
-using App.APINew.Filters;
 using App.Application.Extensions;
 using App.Persistence.Extensions;
+using APP.APINew.Extensions;
 
 var builder = WebApplication.CreateBuilder(args);
 
-builder.Services.AddControllers(options =>
-{
-	options.Filters.Add<FluentValidationFilter>();
-	options.SuppressImplicitRequiredAttributeForNonNullableReferenceTypes = true; //=> reference type'ler için null kontrolü gerçekleþtirmicek
-});
 
-// Add services to the container.
 
 builder.Services.AddControllers();
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
-builder.Services.AddEndpointsApiExplorer();
-builder.Services.AddSwaggerGen();
+
 
 //dbcontext eklendi repository extension ile
 builder.Services.AddRepositories(builder.Configuration).AddServices(builder.Configuration);
 
-builder.Services.AddScoped(typeof(NotFoundFilter<,>));
-builder.Services.AddExceptionHandler<CriticalExceptionHandler>();
-builder.Services.AddExceptionHandler<GlobalExceptionHandler>();
+
+// Add services to the container.
+builder.Services.AddControllersWithFiltersExt().AddSwaggerExt().AddExceptionHandlerExt().AddCacheExt().AddFilterExt(); 
 
 var app = builder.Build();
 
-//exception handler eklendi.
-app.UseExceptionHandler(x => { });
-
-
-// Configure the HTTP request pipeline.
-if (app.Environment.IsDevelopment())
-{
-	app.UseSwagger();
-	app.UseSwaggerUI();
-}
-
-
-
-app.UseHttpsRedirection();
-
-app.UseAuthorization();
+app.UseConfigurePipelineExt();
 
 app.MapControllers();
 

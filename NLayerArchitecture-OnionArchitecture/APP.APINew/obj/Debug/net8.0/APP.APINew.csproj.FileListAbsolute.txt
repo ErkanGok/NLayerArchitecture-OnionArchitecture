@@ -119,9 +119,11 @@ C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchi
 C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\APP.APINew\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
 C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\APP.APINew\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
 C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\APP.APINew\bin\Debug\net8.0\App.Application.dll
+C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\APP.APINew\bin\Debug\net8.0\App.Caching.dll
 C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\APP.APINew\bin\Debug\net8.0\App.Domain.dll
 C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\APP.APINew\bin\Debug\net8.0\App.Persistence.dll
 C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\APP.APINew\bin\Debug\net8.0\App.Application.pdb
+C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\APP.APINew\bin\Debug\net8.0\App.Caching.pdb
 C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\APP.APINew\bin\Debug\net8.0\App.Persistence.pdb
 C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\APP.APINew\bin\Debug\net8.0\App.Domain.pdb
 C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\APP.APINew\obj\Debug\net8.0\APP.APINew.csproj.AssemblyReference.cache
@@ -132,6 +134,7 @@ C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchi
 C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\APP.APINew\obj\Debug\net8.0\APP.APINew.csproj.CoreCompileInputs.cache
 C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\APP.APINew\obj\Debug\net8.0\APP.APINew.MvcApplicationPartsAssemblyInfo.cs
 C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\APP.APINew\obj\Debug\net8.0\APP.APINew.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\APP.APINew\obj\Debug\net8.0\APP.APINew.sourcelink.json
 C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\APP.APINew\obj\Debug\net8.0\rjimswa.dswa.cache.json
 C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\APP.APINew\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
 C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\APP.APINew\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json

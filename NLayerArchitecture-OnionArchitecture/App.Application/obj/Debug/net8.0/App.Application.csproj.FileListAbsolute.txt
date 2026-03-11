@@ -8,6 +8,7 @@ C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchi
 C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\App.Application\obj\Debug\net8.0\App.Application.AssemblyInfoInputs.cache
 C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\App.Application\obj\Debug\net8.0\App.Application.AssemblyInfo.cs
 C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\App.Application\obj\Debug\net8.0\App.Application.csproj.CoreCompileInputs.cache
+C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\App.Application\obj\Debug\net8.0\App.Application.sourcelink.json
 C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\App.Application\obj\Debug\net8.0\App.Appl.090A7001.Up2Date
 C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\App.Application\obj\Debug\net8.0\App.Application.dll
 C:\Users\Erkan\Documents\GitHub\NLayerArchitecture-OnionArchitecture\NLayerArchitecture-OnionArchitecture\App.Application\obj\Debug\net8.0\refint\App.Application.dll

@@ -9,6 +9,7 @@
       "APP.APINew/1.0.0": {
         "dependencies": {
           "App.Application": "1.0.0",
+          "App.Caching": "1.0.0",
           "App.Persistence": "1.0.0",
           "Microsoft.EntityFrameworkCore.Design": "8.0.8",
           "Swashbuckle.AspNetCore": "6.6.2"
@@ -956,6 +957,17 @@
           }
         }
       },
+      "App.Caching/1.0.0": {
+        "dependencies": {
+          "App.Application": "1.0.0"
+        },
+        "runtime": {
+          "App.Caching.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
       "App.Domain/1.0.0": {
         "runtime": {
           "App.Domain.dll": {
@@ -1581,6 +1593,11 @@
       "hashPath": "system.windows.extensions.6.0.0.nupkg.sha512"
     },
     "App.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "App.Caching/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

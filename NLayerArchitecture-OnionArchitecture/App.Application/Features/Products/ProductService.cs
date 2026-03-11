@@ -1,4 +1,5 @@
-﻿using App.Application.Features.Products.Create;
+﻿using App.Application.Contracts.Caching;
+using App.Application.Features.Products.Create;
 using App.Application.Features.Products.Dto;
 using App.Application.Features.Products.Update;
 using App.Domain.Entities;
@@ -8,8 +9,9 @@ using System.Net;
 
 namespace App.Application.Features.Products;
 
-public class ProductService(IProductRepository productRepository, IUnitofWork unitofWork,IMapper mapper/*, IValidator<CreateProductRequest> createProductRequestValidator*/) : IProductService
+public class ProductService(IProductRepository productRepository, IUnitofWork unitofWork,IMapper mapper,ICacheService cacheService/*, IValidator<CreateProductRequest> createProductRequestValidator*/) : IProductService
 {
+	private const string ProductListCacheKey = "ProductListCacheKey";
 	public async Task<ServiceResult<List<ProductDto>>> GetTopPriceProductAsync(int count)
 	{
 		var products = await productRepository.GetTopPriceProductsAsync(count);
@@ -28,8 +30,15 @@ public class ProductService(IProductRepository productRepository, IUnitofWork un
 
 	public async Task<ServiceResult<List<ProductDto>>> GetAllListAsync()
 	{
+		var productListCached = await cacheService.GetAsync<List<ProductDto>>(ProductListCacheKey);
+
+		if(productListCached is not null) return ServiceResult<List<ProductDto>>.Success(productListCached);
+
+		
+
 		var products = await productRepository.GetAllAsync();
 		var productsAsDto = mapper.Map<List<ProductDto>>(products);
+		await cacheService.AddAsync(ProductListCacheKey, productsAsDto, TimeSpan.FromMinutes(1));
 		#region Manuel mapping
 		//var productsAsDto = products.Select(p => new ProductDto(p.ID, p.Name, p.Price, p.Stock)).ToList();
 		#endregion

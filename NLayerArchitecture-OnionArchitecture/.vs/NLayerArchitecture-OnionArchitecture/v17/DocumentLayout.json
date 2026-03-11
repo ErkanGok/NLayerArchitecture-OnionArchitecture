@@ -1,12 +1,105 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Erkan\\Documents\\GitHub\\NLayerArchitecture-OnionArchitecture\\NLayerArchitecture-OnionArchitecture\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE2A655-AE86-4EDD-B54E-339E09E18D18}|APP.APINew\\APP.APINew.csproj|c:\\users\\erkan\\documents\\github\\nlayerarchitecture-onionarchitecture\\nlayerarchitecture-onionarchitecture\\app.apinew\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE2A655-AE86-4EDD-B54E-339E09E18D18}|APP.APINew\\APP.APINew.csproj|solutionrelative:app.apinew\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE2A655-AE86-4EDD-B54E-339E09E18D18}|APP.APINew\\APP.APINew.csproj|c:\\users\\erkan\\documents\\github\\nlayerarchitecture-onionarchitecture\\nlayerarchitecture-onionarchitecture\\app.apinew\\extensions\\configurepipelineextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE2A655-AE86-4EDD-B54E-339E09E18D18}|APP.APINew\\APP.APINew.csproj|solutionrelative:app.apinew\\extensions\\configurepipelineextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE2A655-AE86-4EDD-B54E-339E09E18D18}|APP.APINew\\APP.APINew.csproj|c:\\users\\erkan\\documents\\github\\nlayerarchitecture-onionarchitecture\\nlayerarchitecture-onionarchitecture\\app.apinew\\extensions\\filterextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE2A655-AE86-4EDD-B54E-339E09E18D18}|APP.APINew\\APP.APINew.csproj|solutionrelative:app.apinew\\extensions\\filterextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE2A655-AE86-4EDD-B54E-339E09E18D18}|APP.APINew\\APP.APINew.csproj|c:\\users\\erkan\\documents\\github\\nlayerarchitecture-onionarchitecture\\nlayerarchitecture-onionarchitecture\\app.apinew\\extensions\\swaggerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE2A655-AE86-4EDD-B54E-339E09E18D18}|APP.APINew\\APP.APINew.csproj|solutionrelative:app.apinew\\extensions\\swaggerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE2A655-AE86-4EDD-B54E-339E09E18D18}|APP.APINew\\APP.APINew.csproj|c:\\users\\erkan\\documents\\github\\nlayerarchitecture-onionarchitecture\\nlayerarchitecture-onionarchitecture\\app.apinew\\extensions\\controllerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE2A655-AE86-4EDD-B54E-339E09E18D18}|APP.APINew\\APP.APINew.csproj|solutionrelative:app.apinew\\extensions\\controllerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 239,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConfigurePipelineExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Erkan\\Documents\\GitHub\\NLayerArchitecture-OnionArchitecture\\NLayerArchitecture-OnionArchitecture\\APP.APINew\\Extensions\\ConfigurePipelineExtensions.cs",
+              "RelativeDocumentMoniker": "APP.APINew\\Extensions\\ConfigurePipelineExtensions.cs",
+              "ToolTip": "C:\\Users\\Erkan\\Documents\\GitHub\\NLayerArchitecture-OnionArchitecture\\NLayerArchitecture-OnionArchitecture\\APP.APINew\\Extensions\\ConfigurePipelineExtensions.cs",
+              "RelativeToolTip": "APP.APINew\\Extensions\\ConfigurePipelineExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T23:00:55.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FilterExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Erkan\\Documents\\GitHub\\NLayerArchitecture-OnionArchitecture\\NLayerArchitecture-OnionArchitecture\\APP.APINew\\Extensions\\FilterExtensions.cs",
+              "RelativeDocumentMoniker": "APP.APINew\\Extensions\\FilterExtensions.cs",
+              "ToolTip": "C:\\Users\\Erkan\\Documents\\GitHub\\NLayerArchitecture-OnionArchitecture\\NLayerArchitecture-OnionArchitecture\\APP.APINew\\Extensions\\FilterExtensions.cs",
+              "RelativeToolTip": "APP.APINew\\Extensions\\FilterExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T22:50:43.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SwaggerExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Erkan\\Documents\\GitHub\\NLayerArchitecture-OnionArchitecture\\NLayerArchitecture-OnionArchitecture\\APP.APINew\\Extensions\\SwaggerExtensions.cs",
+              "RelativeDocumentMoniker": "APP.APINew\\Extensions\\SwaggerExtensions.cs",
+              "ToolTip": "C:\\Users\\Erkan\\Documents\\GitHub\\NLayerArchitecture-OnionArchitecture\\NLayerArchitecture-OnionArchitecture\\APP.APINew\\Extensions\\SwaggerExtensions.cs",
+              "RelativeToolTip": "APP.APINew\\Extensions\\SwaggerExtensions.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwBUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T22:39:15.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ControllerExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Erkan\\Documents\\GitHub\\NLayerArchitecture-OnionArchitecture\\NLayerArchitecture-OnionArchitecture\\APP.APINew\\Extensions\\ControllerExtensions.cs",
+              "RelativeDocumentMoniker": "APP.APINew\\Extensions\\ControllerExtensions.cs",
+              "ToolTip": "C:\\Users\\Erkan\\Documents\\GitHub\\NLayerArchitecture-OnionArchitecture\\NLayerArchitecture-OnionArchitecture\\APP.APINew\\Extensions\\ControllerExtensions.cs",
+              "RelativeToolTip": "APP.APINew\\Extensions\\ControllerExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T22:35:04.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erkan\\Documents\\GitHub\\NLayerArchitecture-OnionArchitecture\\NLayerArchitecture-OnionArchitecture\\APP.APINew\\Program.cs",
+              "RelativeDocumentMoniker": "APP.APINew\\Program.cs",
+              "ToolTip": "C:\\Users\\Erkan\\Documents\\GitHub\\NLayerArchitecture-OnionArchitecture\\NLayerArchitecture-OnionArchitecture\\APP.APINew\\Program.cs",
+              "RelativeToolTip": "APP.APINew\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T22:29:04.594Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
